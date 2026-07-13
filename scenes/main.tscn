@@ -1,6 +1,8 @@
 [gd_scene format=3 uid="uid://bnmgs4ao6gm0r"]
 
 [ext_resource type="Script" uid="uid://bnuew6bski01y" path="res://scenes/car.gd" id="1_o5qli"]
+[ext_resource type="Texture2D" uid="uid://dqk8qohtn5irc" path="res://assets/pixil-frame-0.png" id="2_0wfyh"]
+[ext_resource type="Script" uid="uid://b6hmg65qc80j8" path="res://scenes/track.gd" id="3_sugp2"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_b8y50"]
 size = Vector2(60, 30)
@@ -13,5 +15,9 @@ script = ExtResource("1_o5qli")
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Car" unique_id=1969755489]
 shape = SubResource("RectangleShape2D_b8y50")
 
-[node name="Polygon2D" type="Polygon2D" parent="Car" unique_id=669797659]
-polygon = PackedVector2Array(-30, -15, 20, -15, 30, 0, 20, 15, -30, 15)
+[node name="Sprite2D" type="Sprite2D" parent="Car" unique_id=1909477737]
+rotation = 1.5707964
+texture = ExtResource("2_0wfyh")
+
+[node name="Track" type="Node2D" parent="." unique_id=716068480]
+script = ExtResource("3_sugp2")
